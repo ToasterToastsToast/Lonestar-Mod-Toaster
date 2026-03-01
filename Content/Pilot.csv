@@ -1,0 +1,3 @@
+ID,PilotTitle,PilotTitle_,PilotName,PilotName_,Pros,Description,Description_,Race,UnlockLv,Talent,RandomSlotNum,InGame,SpritePath,Remark,PilotMonologue
+string,string,string,string,string,string[],string,string,int,int,string,int,bool,string,void,string
+Toaster,@/Title/Toaster,烤面包机,@/Name/Toaster,70457312,;7;;77;;88;;;,@/Des/Toaster,一个来自厨房的智能烤面包机，它和它的两个面包片一起走向宇宙。,1,0,TwoSlices,2,TRUE,Toaster.png,,
